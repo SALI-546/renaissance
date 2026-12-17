@@ -12,9 +12,9 @@ const parts = [
 ]
 
 const boxes = [
-  { file: 'boite-verte.png', title: 'La boîte verte' },
-  { file: 'boite-noire.png', title: 'La boîte noire' },
-  { file: 'emballage.png', title: 'L’emballage à plat' },
+  { file: 'boite-verte.jpg', title: 'La boîte verte' },
+  { file: 'boite-rose.jpg', title: 'La boîte rose' },
+  { file: 'boite-violette.jpg', title: 'La boîte violette' },
 ]
 
 export function Reparable({ go, openImage }: { go: Go; openImage: (title: string, image: string) => void }) {
@@ -48,15 +48,15 @@ export function Reparable({ go, openImage }: { go: Go; openImage: (title: string
         </Message>
       </div>
       <h2 className="mb-4 text-card font-extrabold text-navy">Les emballages Renaissance</h2>
-      <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+      <div className="grid gap-4 md:grid-cols-3">
         {boxes.map((x) => (
           <button
             key={x.file}
             onClick={() => openImage(x.title, x.file)}
             aria-label={`Agrandir : ${x.title}`}
-            className="rounded-3xl bg-white p-6 md:p-8 text-left hover:border-teal md:last:col-span-2 lg:last:col-span-1"
+            className="rounded-3xl bg-white p-6 text-left hover:border-teal"
           >
-            <Picture file={x.file} alt={x.title} className="mb-4 h-48 w-full" />
+            <Picture file={x.file} alt={x.title} className="mb-4 h-80 w-full" />
             <span className="flex items-center justify-between font-bold">
               {x.title}
               <Icon name="plus" />
@@ -65,7 +65,7 @@ export function Reparable({ go, openImage }: { go: Go; openImage: (title: string
         ))}
       </div>
       <p className="mt-4 text-sm text-muted">
-        Anciens visuels d’emballage. Les caractéristiques du prototype sont indiquées sur cette page.
+        Visuels des futures boîtes. Aucune ampoule n’est encore vendue.
       </p>
       <div className="mt-8">
         <Button onClick={() => go('boutiques')}>Trouver une boutique<Icon name="arrow" className="h-5 w-5" /></Button>

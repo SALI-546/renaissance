@@ -19,6 +19,13 @@ const services: { page: Page; eyebrow: string; title: string; text: string; imag
   { page: 'reprise', eyebrow: '03 · Reprise', title: 'Votre ampoule grillée vaut 100 FCFA.', text: 'Toutes marques acceptées. Rapportez-la, elle sera recyclée.', image: 'boitier.png', tone: 'bg-light text-ink' },
 ]
 
+// Service envisagé pour plus tard : il n'existe pas encore.
+const lampadaires: { icon: IconName; title: string; text: string }[] = [
+  { icon: 'sun', title: 'Le problème', text: 'À Parakou, des lampadaires solaires publics sont en panne.' },
+  { icon: 'tools', title: 'La solution, plus tard', text: 'Les réparer, les remettre en état et les entretenir.' },
+  { icon: 'shield', title: 'La valeur', text: 'Des économies pour l’État et plus de sécurité pour tous.' },
+]
+
 const culotText: Record<Culot, string> = { B22: 'Culot à baïonnette', E27: 'Culot à vis' }
 
 export function Accueil({ go, collected }: { go: Go; collected: number }) {
@@ -174,10 +181,27 @@ export function Accueil({ go, collected }: { go: Go; collected: number }) {
               <p className="mt-2 text-sm text-white/70">Compteur de démonstration. Il démarre à zéro.</p>
             </div>
           </div>
-          <p className="mt-6 flex items-center gap-2 text-sm text-muted">
-            <Icon name="package" className="h-4 w-4" />
-            Les photos d’emballage sont d’anciens visuels. Les caractéristiques à retenir sont celles de ce site.
-          </p>
+        </Container>
+      </section>
+
+      <section className="pb-16">
+        <Container>
+          <div className="mb-8">
+            <Eyebrow>Plus tard · Version 2</Eyebrow>
+            <h2 className="max-w-3xl text-title font-extrabold leading-[1.05] text-navy">Après les ampoules, les lampadaires solaires.</h2>
+          </div>
+          <div className="grid gap-4 md:grid-cols-3">
+            {lampadaires.map((x) => (
+              <article key={x.title} className="rounded-3xl bg-white p-6 md:p-8">
+                <span className="flex h-12 w-12 items-center justify-center rounded-full bg-teal-soft text-teal">
+                  <Icon name={x.icon} />
+                </span>
+                <h3 className="mt-4 text-card font-extrabold text-navy">{x.title}</h3>
+                <p className="mt-2 text-muted">{x.text}</p>
+              </article>
+            ))}
+          </div>
+          <p className="mt-4 text-sm text-muted">Ce service n’existe pas encore. Il viendra après le lancement des ampoules.</p>
         </Container>
       </section>
     </>

@@ -22,7 +22,8 @@ Le site présente le service tel qu'il fonctionnera, en sept écrans :
 - Aucune commande n'est envoyée et aucun paiement n'est possible.
 - Rien n'est enregistré : les données s'effacent quand on recharge la page.
 - Le compteur des ampoules reprises démarre à zéro.
-- Les photos d'emballage sont d'anciens visuels. Les caractéristiques à retenir sont celles du site : un seul modèle, 15 W.
+- Les photos d'emballage sont les visuels des futures boîtes. Les caractéristiques à retenir sont celles du site : un seul modèle, 15 W.
+- La réparation des lampadaires solaires publics est prévue pour plus tard (version 2) : ce service n'existe pas encore.
 
 ## Installer et lancer
 

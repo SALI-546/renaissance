@@ -21,7 +21,7 @@ export function Footer() {
         <div className="grid gap-12 border-b border-white/15 py-16 lg:grid-cols-12">
           <div className="lg:col-span-4">
             <div className="flex items-center gap-2">
-              <Picture file="logo.jpeg" alt="" className="h-12 w-12 rounded-full bg-white" />
+              <Picture file="logo.png" alt="" className="h-12 w-12 rounded-full bg-white" />
               <span className="font-display text-card font-extrabold">Renaissance</span>
             </div>
             <p className="mt-6 font-display text-title font-extrabold leading-tight text-light">Au coeur de la lumière.</p>
