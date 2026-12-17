@@ -27,7 +27,7 @@ export const validSerial = (s: string) => /^RNS-\d{5,}$/.test(s)
 // Dates calculées à partir du jour courant pour que les exemples restent valables.
 export const initialSales = (): Sale[] => [
   { id: 'RNS-00127', date: dateOffset(-2), end: endDate(dateOffset(-2)) },
-  { id: 'RNS-00042', date: dateOffset(-12), end: endDate(dateOffset(-12)) },
+  { id: 'RNS-00042', date: dateOffset(-15), end: endDate(dateOffset(-15)) },
 ]
 
 export const reprisesLabel = (n: number) =>

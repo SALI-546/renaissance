@@ -1,6 +1,6 @@
 # Renaissance — Au coeur de la lumière
 
-Prototype de démonstration du projet Renaissance : une ampoule LED de 15 W assemblée à Parakou (Bénin), garantie 9 mois, réparable, et reprise quand elle grille.
+Prototype de démonstration du projet Renaissance : une ampoule LED de 15 W assemblée à Parakou (Bénin), garantie 12 mois, réparable, et reprise quand elle grille.
 
 ## Ce que montre ce prototype
 

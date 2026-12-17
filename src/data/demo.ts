@@ -3,7 +3,7 @@ export const PRIX_AMPOULE = 800
 export const REMISE_REPRISE = 100
 export const PUISSANCE = '15\u00a0W'
 export const CULOTS = ['B22', 'E27'] as const
-export const GARANTIE_MOIS = 9
+export const GARANTIE_MOIS = 12
 export const REPRISES_DEPART = 0
 
 export type Culot = (typeof CULOTS)[number]

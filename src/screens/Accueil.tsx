@@ -8,13 +8,13 @@ import { money, reprisesLabel } from '../lib/format'
 import type { Go, Page } from '../pages'
 
 const facts: { icon: IconName; title: string; text: string }[] = [
-  { icon: 'shield', title: '9 mois', text: 'de garantie, échange immédiat' },
+  { icon: 'shield', title: '12 mois', text: 'de garantie, échange immédiat' },
   { icon: 'tools', title: 'Réparable', text: 'la carte LED se remplace' },
   { icon: 'recycle', title: money(REMISE_REPRISE), text: 'de remise par ampoule rapportée' },
 ]
 
 const services: { page: Page; eyebrow: string; title: string; text: string; image: string; tone: string }[] = [
-  { page: 'garantie', eyebrow: '01 · Garantie', title: 'Neuf mois. Échange immédiat.', text: 'Chaque ampoule a son numéro de série. Vous vérifiez votre garantie en un instant.', image: 'e27.png', tone: 'bg-white text-ink' },
+  { page: 'garantie', eyebrow: '01 · Garantie', title: 'Douze mois. Échange immédiat.', text: 'Chaque ampoule a son numéro de série. Vous vérifiez votre garantie en un instant.', image: 'e27.png', tone: 'bg-white text-ink' },
   { page: 'reparable', eyebrow: '02 · Réparable', title: 'On change la carte, on garde le boîtier.', text: 'Quand la carte LED grille, un professionnel la remplace. Moins de déchets.', image: 'carte-led.png', tone: 'bg-navy text-white' },
   { page: 'reprise', eyebrow: '03 · Reprise', title: 'Votre ampoule grillée vaut 100 FCFA.', text: 'Toutes marques acceptées. Rapportez-la, elle sera recyclée.', image: 'boitier.png', tone: 'bg-light text-ink' },
 ]
@@ -39,7 +39,7 @@ export function Accueil({ go, collected }: { go: Go; collected: number }) {
               La lumière d’ici. <span className="text-light">Qui dure.</span>
             </h1>
             <p className="mt-6 max-w-xl text-lg text-white/85">
-              Une ampoule LED de {PUISSANCE}, garantie 9 mois, réparable, et reprise quand elle grille.
+              Une ampoule LED de {PUISSANCE}, garantie 12&nbsp;mois, réparable, et reprise quand elle grille.
             </p>
             <div className="mt-8 flex flex-wrap gap-4">
               <Button variant="light" onClick={() => go('commander')}>Commander<Icon name="arrow" className="h-5 w-5" /></Button>
@@ -150,7 +150,7 @@ export function Accueil({ go, collected }: { go: Go; collected: number }) {
                 <div className="col-span-3">
                   <p className="text-xs font-bold uppercase tracking-[0.16em] text-teal">{culotText[c]}</p>
                   <h3 className="mt-2 text-card font-extrabold text-navy">Renaissance {PUISSANCE} · {c}</h3>
-                  <p className="mt-2 text-muted">Garantie 9 mois · Réparable</p>
+                  <p className="mt-2 text-muted">Garantie 12&nbsp;mois · Réparable</p>
                   <div className="mt-4 flex flex-wrap items-center justify-between gap-4">
                     <strong className="font-display text-card font-extrabold text-navy">{money(PRIX_AMPOULE)}</strong>
                     <button onClick={() => go('commander')} aria-label={`Commander la ${c}`} className="flex h-12 w-12 items-center justify-center rounded-full bg-navy text-white hover:bg-ocean">
